@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Input data files (not tracked — too large / proprietary)
+challenge_daily_sell_out_pricing.csv
+challenge_inventory.csv
+challenge_store_catalog.csv
+challenge_upc_catalog.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
